@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiptoi-cli"
+version = "0.1.0"
+description = "TUI/CLI für den tiptoi-Stift: Titel auf dem Stift ansehen, im Ravensburger-Katalog suchen, aufspielen und entfernen"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Johannes Fürwentsches" }]
+keywords = ["tiptoi", "ravensburger", "gme", "tui"]
+
+[project.urls]
+Homepage = "https://github.com/jfuerwentsches/tiptoi-cli"
+
+[project.scripts]
+tiptoi = "tiptoi.cli:main"
+
+[tool.setuptools]
+packages = ["tiptoi"]
