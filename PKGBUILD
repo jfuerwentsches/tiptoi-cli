@@ -11,7 +11,7 @@ makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel
 optdepends=('mpv: Audio abspielen (alternativ ffmpeg oder libpulse)'
             'ffmpeg: eigene Audiodateien hinzufügen und abspielen')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('9a923587ddda0b25f1550785108edddcc659366291a785f5bc52273a8d6c0c8e')
 
 build() {
   cd "$pkgname-$pkgver"
